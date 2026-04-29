@@ -1,0 +1,39 @@
+
+      /* Definindo o fundo da página (gradient) e centralizar o cont*/
+      body {
+        width: 100%; /* Largura */
+        height: 100vh; /* Altura */
+        background-color: rgb(39, 39, 39); /* Cor */
+        display: flex; /* Permite o alinhamento e distribuição flexível dos elementos filhos */
+        align-items: center; /*Alinhamento vertical*/
+        justify-content: center; /*Alinhamento horizontal*/
+        background-size: 100% 100%; /* Define o tamanho da Imagem(ou nesse caso, do Gif) */
+        background-position: center; /* Define a posição inicial de uma imagem de fundo */
+        background-repeat: no-repeat; /* Define se a Imagem vai se repetir ou não */
+        min-height: 100%;
+        position: relative; /* Para que #jogador absoluto use este como referência */
+        }
+
+      /*Estilizando o botão*/
+      .Altura button{
+        width: 200px; /* Largura */
+        height: auto; /* Altura */
+        padding: 12px; /* Cria a distância entre o conteúdo do elemento e suas bordas. */
+        margin-top: 12px; /* Define o espaço do elemento com o elemento de cima */
+        border: 2px solid rgba(7, 255, 143, 0.505); /* Define e estiliza as bordas dos elementos HTML. */
+        border-radius: 8px; /* arredonda os cantos de um elemento. */
+        background-color: rgba(30, 141, 87, 0.25); /* Define a cor e opacidade */
+        color: rgba(7, 255, 143, 0.505); /* Define a cor das Letras */
+        font-size: 16px; /* Tamanho das letras */
+        font-weight: 900; /* Grossura das letras */
+        font-style: oblique; /* Estilo das letras(Normal, Italic e Oblique */
+        text-shadow: 0 0 10px #3dff81; /* Brilho ou sombra, dependendo da cor */
+        box-shadow: 0 0 5px #3dff81; 
+        }
+
+      /* Animação do botão ao cursor passar por cima do mesmo */
+      .Altura button:hover {
+        text-shadow: 0 0 10px #3dff81; /* Brilho ou sombra, dependendo da cor */
+        background-color: rgba(10, 255, 128, 0.25); /* define a cor e transparencia */
+        box-shadow: 0 0 10px #3dff81;
+        }

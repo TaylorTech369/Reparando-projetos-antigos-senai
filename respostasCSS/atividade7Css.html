@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabela Estilizada</title>
+    <style>
+        .tabela-notas {
+            /* Define a largura da tabela como 100% do seu contêiner. */
+            width: 100%;
+            
+            /* Combina as bordas das células em uma única borda. */
+            border-collapse: collapse;
+            
+            /* Adiciona uma margem para centralizar a tabela na página. */
+            margin: 20px auto;
+            
+            /* Define a largura máxima da tabela. */
+            max-width: 600px;
+            
+            /* Define a fonte da tabela. */
+            font-family: Arial, sans-serif;
+        }
+
+        .tabela-notas th, .tabela-notas td {
+            /* Adiciona bordas finas às células da tabela. */
+            border: 1px solid #ddd;
+            
+            /* Adiciona espaçamento interno às células. */
+            padding: 12px;
+            
+            /* Alinha o texto das células ao centro. */
+            text-align: center;
+        }
+
+        .tabela-notas thead {
+            /* Define a cor de fundo do cabeçalho da tabela como cinza. */
+            background-color: #f2f2f2;
+            
+            /* Adiciona uma borda inferior ao cabeçalho. */
+            border-bottom: 2px solid #ddd;
+        }
+
+        .tabela-notas th {
+            /* Define a cor do texto do cabeçalho. */
+            color: #333;
+        }
+
+        .tabela-notas tbody tr:hover {
+            /* Altera a cor de fundo da linha quando o mouse passa por cima. */
+            background-color: #f5f5f5;
+        }
+    </style>
+</head>
+<body>
+
+    <table class="tabela-notas">
+        <thead>
+            <tr>
+                <th>Aluno</th>
+                <th>Nota</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Ana</td>
+                <td>9.5</td>
+            </tr>
+            <tr>
+                <td>Bruno</td>
+                <td>8.0</td>
+            </tr>
+            <tr>
+                <td>Clara</td>
+                <td>7.8</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>

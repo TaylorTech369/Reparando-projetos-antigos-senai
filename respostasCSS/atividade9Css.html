@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alternador de Tema</title>
+    <style>
+        /* Estilos globais para o corpo da página. */
+        body {
+            /* Define uma transição suave para as mudanças de cor de fundo e texto. */
+            transition: background-color 0.5s, color 0.5s;
+            /* Define a fonte padrão para a página. */
+            font-family: Arial, sans-serif;
+            /* Adiciona um padding para dar espaço ao conteúdo. */
+            padding: 20px;
+        }
+
+        /* Estilos para o tema claro (padrão). */
+        .tema-claro {
+            /* Define a cor de fundo como branco. */
+            background-color: white;
+            /* Define a cor do texto como preto. */
+            color: black;
+        }
+
+        /* Estilos para o tema escuro. */
+        .tema-escuro {
+            /* Define a cor de fundo como preto. */
+            background-color: #121212;
+            /* Define a cor do texto como branco. */
+            color: white;
+        }
+
+        /* Estilos para os botões. */
+        button {
+            /* Remove a borda padrão. */
+            border: none;
+            /* Adiciona um padding para espaçamento interno. */
+            padding: 10px 20px;
+            /* Adiciona um espaçamento externo entre os botões. */
+            margin: 5px;
+            /* Arredonda as bordas. */
+            border-radius: 5px;
+            /* Altera o cursor para indicar que o botão é clicável. */
+            cursor: pointer;
+            /* Adiciona uma transição suave para o efeito hover. */
+            transition: background-color 0.3s;
+        }
+
+        /* Estilos para os botões no tema claro. */
+        .tema-claro button {
+            /* Define a cor de fundo dos botões no tema claro. */
+            background-color: #f0f0f0;
+            /* Define a cor do texto dos botões no tema claro. */
+            color: black;
+        }
+
+        /* Efeito hover para os botões no tema claro. */
+        .tema-claro button:hover {
+            /* Escurece a cor de fundo ao passar o mouse. */
+            background-color: #ddd;
+        }
+
+        /* Estilos para os botões no tema escuro. */
+        .tema-escuro button {
+            /* Define a cor de fundo dos botões no tema escuro. */
+            background-color: #333;
+            /* Define a cor do texto dos botões no tema escuro. */
+            color: white;
+        }
+
+        /* Efeito hover para os botões no tema escuro. */
+        .tema-escuro button:hover {
+            /* Escurece a cor de fundo ao passar o mouse. */
+            background-color: #555;
+        }
+    </style>
+</head>
+<body class="tema-claro">
+
+    <h1>Bem-vindo!</h1>
+    <button id="modoClaro">Modo Claro</button>
+    <button id="modoEscuro">Modo Escuro</button>
+
+    <script>
+        // Aguarda o carregamento completo do DOM para evitar erros.
+        document.addEventListener('DOMContentLoaded', () => {
+
+            // Seleciona o corpo da página.
+            const body = document.body;
+            // Seleciona o botão com o ID "modoClaro".
+            const btnClaro = document.getElementById('modoClaro');
+            // Seleciona o botão com o ID "modoEscuro".
+            const btnEscuro = document.getElementById('modoEscuro');
+
+            // Adiciona um evento de clique ao botão "Modo Claro".
+            btnClaro.addEventListener('click', () => {
+                // Remove a classe "tema-escuro".
+                body.classList.remove('tema-escuro');
+                // Adiciona a classe "tema-claro".
+                body.classList.add('tema-claro');
+            });
+
+            // Adiciona um evento de clique ao botão "Modo Escuro".
+            btnEscuro.addEventListener('click', () => {
+                // Remove a classe "tema-claro".
+                body.classList.remove('tema-claro');
+                // Adiciona a classe "tema-escuro".
+                body.classList.add('tema-escuro');
+            });
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,125 @@
+/* Estiliza o corpo da página. */
+body {
+    /* Define uma fonte amigável para toda a página. */
+    font-family: Arial, sans-serif;
+    
+    /* Define a cor de fundo do corpo. */
+    background-color: #f0f2f5;
+    
+    /* Remove a margem padrão do corpo. */
+    margin: 0;
+    
+    /* Usa Flexbox para centralizar o contêiner de login na tela. */
+    display: flex;
+    
+    /* Alinha o contêiner de login no centro horizontal. */
+    justify-content: center;
+    
+    /* Alinha o contêiner de login no centro vertical. */
+    align-items: center;
+    
+    /* Define a altura do corpo para ocupar 100% da viewport. */
+    height: 100vh;
+}
+
+/* Estiliza o contêiner principal da tela de login. */
+.login-container {
+    /* Define a largura do contêiner. */
+    width: 350px;
+    
+    /* Define a cor de fundo do contêiner. */
+    background-color: #fff;
+    
+    /* Adiciona um padding interno. */
+    padding: 30px;
+    
+    /* Adiciona bordas arredondadas ao contêiner. */
+    border-radius: 8px;
+    
+    /* Adiciona uma sombra suave para dar profundidade. */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Estiliza o título do formulário de login. */
+.login-container h2 {
+    /* Centraliza o texto do título. */
+    text-align: center;
+    
+    /* Define a cor do título. */
+    color: #333;
+    
+    /* Adiciona uma margem inferior. */
+    margin-bottom: 20px;
+}
+
+/* Estiliza o agrupamento de campos de entrada (input-group). */
+.input-group {
+    /* Adiciona uma margem inferior para separar os grupos de campos. */
+    margin-bottom: 15px;
+}
+
+/* Estiliza o rótulo (label) dos campos. */
+.input-group label {
+    /* Define a cor do rótulo. */
+    color: #555;
+    
+    /* Exibe o rótulo como um bloco para que ele ocupe uma linha inteira. */
+    display: block;
+    
+    /* Adiciona uma margem inferior ao rótulo. */
+    margin-bottom: 5px;
+}
+
+/* Estiliza os campos de entrada (inputs). */
+.input-group input {
+    /* Define a largura do input para ocupar todo o espaço disponível. */
+    width: 100%;
+    
+    /* Adiciona um padding interno para o texto não ficar colado nas bordas. */
+    padding: 10px;
+    
+    /* Adiciona uma borda sutil. */
+    border: 1px solid #ddd;
+    
+    /* Adiciona bordas arredondadas. */
+    border-radius: 5px;
+    
+    /* Define o tamanho da fonte. */
+    font-size: 16px;
+}
+
+/* Estiliza o botão de envio. */
+button[type="submit"] {
+    /* Define a largura total do botão. */
+    width: 100%;
+    
+    /* Adiciona um padding interno. */
+    padding: 12px;
+    
+    /* Define a cor de fundo do botão. */
+    background-color: #007bff;
+    
+    /* Define a cor do texto do botão. */
+    color: #fff;
+    
+    /* Remove a borda padrão do botão. */
+    border: none;
+    
+    /* Adiciona bordas arredondadas. */
+    border-radius: 5px;
+    
+    /* Define o tamanho da fonte. */
+    font-size: 16px;
+    
+    /* Altera o cursor para indicar que o botão é clicável. */
+    cursor: pointer;
+    
+    /* Adiciona uma transição suave para o efeito hover. */
+    transition: background-color 0.3s ease;
+}
+
+/* Estiliza o botão ao passar o mouse. */
+button[type="submit"]:hover {
+    /* Altera a cor de fundo do botão para uma versão mais escura. */
+    background-color: #0056b3;
+}

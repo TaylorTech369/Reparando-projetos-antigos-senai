@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu de Navegação Horizontal</title>
+    <style>
+        .menu {
+            /* Usa Flexbox para alinhar os itens horizontalmente. */
+            display: flex;
+            
+            /* Adiciona um padding para dar espaço interno ao menu. */
+            padding: 10px;
+            
+            /* Define a cor de fundo do menu. */
+            background-color: #333;
+            
+            /* Remove as margens padrão do elemento nav. */
+            margin: 0;
+            
+            /* Centraliza os itens no eixo cruzado (verticalmente). */
+            align-items: center;
+            
+            /* Adiciona um espaço entre os links, mas não nas extremidades. */
+            justify-content: space-around;
+        }
+
+        .menu a {
+            /* Define a cor do texto do link como branco. */
+            color: white;
+            
+            /* Remove o sublinhado padrão dos links. */
+            text-decoration: none;
+            
+            /* Define o tamanho da fonte. */
+            font-size: 18px;
+            
+            /* Adiciona espaçamento interno para os links, tornando a área de clique maior. */
+            padding: 14px 20px;
+            
+            /* Adiciona uma transição suave para as mudanças de cor. */
+            transition: background-color 0.3s ease;
+        }
+
+        .menu a:hover {
+            /* Quando o mouse passa por cima (hover), muda a cor de fundo para um cinza mais claro. */
+            background-color: #575757;
+            
+            /* Arredonda levemente as bordas do fundo ao passar o mouse. */
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="menu">
+        <a href="#">Início</a>
+        <a href="#">Sobre</a>
+        <a href="#">Serviços</a>
+        <a href="#">Contato</a>
+    </nav>
+
+</body>
+</html>

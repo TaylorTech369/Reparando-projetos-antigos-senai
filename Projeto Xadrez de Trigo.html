@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Potência em JavaScript</title>
+</head>
+<body>
+  <script>
+    // Começa com 1 grão na primeira casa
+    let trigo = 1;
+    let total = 0;
+
+    // Loop para as 64 casas do tabuleiro
+    for (let i = 1; i <= 64; i++) {
+      total += trigo;     // Soma os grãos
+      trigo *= 2;         // Dobra para a próxima casa
+    }
+
+    alert("Total de grãos no tabuleiro: " + total);
+  </script>
+</body>
+</html>
+

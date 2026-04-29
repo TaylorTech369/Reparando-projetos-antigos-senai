@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tabuada</title>
+
+<h1>Tabuada</h1>
+
+<style>
+.tabuada {
+    display: flex;
+    flex-direction: column;
+}
+.resultado {
+    margin: 5px 0;
+    font-size: 18px;
+}
+</style>
+
+</head>
+<body>
+<div class="tabuada" id="tabuada"></div>
+
+<script>
+    var numeroInicial = Number(prompt("Digite o número escolhido por vc"));
+    var container = document.getElementById("tabuada");
+
+    for (let x = 1; x <= 10; x++) {
+        var resultado = numeroInicial * x;
+        var resultElement = document.createElement("div");
+        
+        resultElement.className = "resultado";
+
+        resultElement.textContent = `${numeroInicial} x ${x} = ${resultado}`;
+        container.appendChild(resultElement);
+    }
+</script>
+</body>
+</html>

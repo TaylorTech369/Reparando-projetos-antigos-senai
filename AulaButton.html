@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        
+        #aula {
+            background: rgb(167, 167, 167);
+            text-align: center;
+            width: 300px;
+            padding: 100px;
+        }
+    </style>
+
+</head>
+<body>
+
+    <div id="aula" onclick="click()">Botão</div>
+
+    <script>
+        //const aula = document.getElementById("aula");
+
+        function click() {
+            alert("clique")
+            aula.style.background =  'yellow'
+            aula.innerText = 'Clicou'
+            aula.style.color = 'white'
+        }
+        function entrar(){
+            alert("Entrou na aula")
+            aula.style.background = 'green'
+            aula.innerText = 'Entrou'
+        }
+    </script>
+        
+        
+</body>
+</html>

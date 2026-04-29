@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista com Ícones Personalizados</title>
+    <style>
+        .lista-tarefas {
+            /* Remove as bolinhas padrão da lista. */
+            list-style-type: none;
+            
+            /* Adiciona um padding para dar espaço interno à lista. */
+            padding: 0;
+            
+            /* Define a largura máxima da lista para melhor visualização. */
+            max-width: 400px;
+            
+            /* Centraliza a lista na página. */
+            margin: 50px auto;
+        }
+
+        .lista-tarefas li {
+            /* Adiciona espaçamento entre os itens da lista. */
+            margin-bottom: 10px;
+            
+            /* Adiciona um padding para dar espaço ao redor do texto. */
+            padding-left: 25px;
+            
+            /* Altera a posição dos itens para permitir o posicionamento do pseudo-elemento. */
+            position: relative;
+        }
+
+        .lista-tarefas li::before {
+            /* Adiciona um pseudo-elemento antes de cada item da lista. */
+            content: "✓";
+            
+            /* Define a cor do ícone como verde. */
+            color: green;
+            
+            /* Define a posição do pseudo-elemento como absoluta, permitindo posicioná-lo. */
+            position: absolute;
+            
+            /* Posiciona o ícone à esquerda do item. */
+            left: 0;
+            
+            /* Alinha o ícone verticalmente com o texto. */
+            top: 0;
+            
+            /* Define o tamanho da fonte do ícone para destacá-lo. */
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+<body>
+
+    <ul class="lista-tarefas">
+        <li>Estudar CSS</li>
+        <li>Praticar exercícios</li>
+        <li>Fazer um projeto</li>
+    </ul>
+
+</body>
+</html>

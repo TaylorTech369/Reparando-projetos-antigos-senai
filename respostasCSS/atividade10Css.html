@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destaque de Texto com Hover</title>
+    <style>
+        .destaque {
+            /* Define a cor inicial do texto como preto. */
+            color: black;
+            
+            /* Adiciona espaçamento interno ao redor do texto. */
+            padding: 10px;
+            
+            /* Define uma transição suave de 0.3 segundos para todas as propriedades. */
+            transition: all 0.3s ease;
+        }
+
+        .destaque:hover {
+            /* Ao passar o mouse, a cor de fundo do texto muda para amarelo claro. */
+            background-color: #ffffe0;
+            
+            /* Altera a cor do texto para um tom mais escuro para garantir a legibilidade. */
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <p class="destaque">Passe o mouse sobre este texto para ver o efeito.</p>
+
+</body>
+</html>

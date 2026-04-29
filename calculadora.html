@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1 id="tela">Conta</h1>
+
+    <button id="um" onclick="">1</button>
+    <button id="dois" onclick="">2</button>
+    <button id="tres" onclick="">3</button>
+    <button id="quatro" onclick="">4</button>
+    <button id="cinco" onclick="">5</button>
+    <button id="seis" onclick="">6</button>
+    <button id="sete" onclick="">7</button>
+    <button id="oito" onclick="">8</button>
+    <button id="nove" onclick="">9</button>
+    <button id="zero" onclick="">0</button>
+    <button id="soma" onclick="">+</button>
+
+    <script>
+    
+    document.getElementById("um").addEventListener("click", function() {
+        document.getElementById("tela").textContent += "1";
+    });
+    document.getElementById("dois").addEventListener("click", function() {
+        document.getElementById("tela").textContent += "2";
+    });
+    document.getElementById("tres").addEventListener("click", function() {
+        document.getElementById("tela").textContent += "3";
+    });
+    document.getElementById("quatro").addEventListener("click", function() {
+        document.getElementById("tela").textContent += "4";
+    });
+    document.getElementById("cinco").addEventListener("click", function() {
+        document.getElementById("tela").textContent += "5";
+    });
+    document.getElementById("seis").addEventListener("click", function() {
+        document.getElementById("tela").textContent += "6";
+    });
+    document.getElementById("sete").addEventListener("click", function() {
+        document.getElementById("tela").textContent += "7";
+    });
+    document.getElementById("oito").addEventListener("click", function() {
+        document.getElementById("tela").textContent += "8";
+    });
+    document.getElementById("nove").addEventListener("click", function() {
+        document.getElementById("tela").textContent += "9";
+    });
+    document.getElementById("zero").addEventListener("click", function() {
+        document.getElementById("tela").textContent += "0";
+    });
+    document.getElementById("soma").addEventListener("click", function() {
+        let tela = document.getElementById("tela").textContent;
+        let numeros = tela.split("+");})
+
+    //let numero1 = Number(prompt("Primeiro Numero"))
+    //let numero2 = Number(prompt("Segundo Numero"))
+    //let resposta = numero1 + numero2
+    //let tela = `${numero1} + ${numero2} = ${resposta}`
+
+    //document.getElementById("tela").textContent = `${tela}`
+    
+
+
+    </script>
+</body>
+</html>

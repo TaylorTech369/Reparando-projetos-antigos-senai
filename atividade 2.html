@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+
+        quantidades = Number(prompt("Quantas vezes vc quer a repetição?????"))
+
+        numero = 1
+
+        zero_a_Vinte_e_Cinco = 0
+        vinte_e_Seis_a_Cinquenta = 0
+        cinquenta_e_um_a_Setenta_e_Cinco = 0
+        setenta_e_seis_a_Cem = 0
+
+        if(quantidades <= 20) {
+        while(quantidades >= 1) {
+
+           number = Number(prompt(`${numero}° - Escolha um numero de 0 a 100`))
+           console.log(number)
+
+            quantidades = quantidades - 1
+            numero = numero + 1
+
+            if(number >= 0 && number <= 25) {
+                zero_a_Vinte_e_Cinco = zero_a_Vinte_e_Cinco + 1
+            }
+
+            else if(number >= 26 && number <= 50) {
+                vinte_e_Seis_a_Cinquenta = vinte_e_Seis_a_Cinquenta + 1
+            }
+
+            else if(number >= 51 && number <= 75) {
+                cinquenta_e_um_a_Setenta_e_Cinco = cinquenta_e_um_a_Setenta_e_Cinco + 1
+            }
+
+            else if(number >= 76 && number <= 100) {
+                setenta_e_seis_a_Cem = setenta_e_seis_a_Cem + 1
+            }
+
+            else if(number < 0 || number > 100) {
+                alert("Numero invalido, digite um numero entre 0 e 100")
+            }
+
+            else {
+                alert("erro")
+            }
+
+        }}
+
+        else {
+            alert("Escolhe um numero menor que 20(pro teste n ficar mt longo)")
+        }
+        alert(` \n Zero a Vinte e Cinco: ${zero_a_Vinte_e_Cinco} 
+                \n Vinte e Seis a Cinquenta: ${vinte_e_Seis_a_Cinquenta} 
+                \n Cinquenta e Um a Setenta e Cinco: ${cinquenta_e_um_a_Setenta_e_Cinco} 
+                \n Setenta e Seis a Cem: ${setenta_e_seis_a_Cem}`)
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </script>
+    
+</body>
+</html>

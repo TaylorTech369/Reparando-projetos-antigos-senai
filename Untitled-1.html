@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documento</title>
+</head>
+<body>
+    <script>
+        var alturas = [];
+        for (let i = 0; i <= 15; i++) {
+            var altura = Number(prompt("Digite a altura da " + (i + 1) + "ª pessoa:"));
+            alturas.push(altura); // Adiciona a altura ao array
+        }
+
+        var maiorAltura = Math.max(...alturas);
+        var menorAltura = Math.min(...alturas);
+
+        alert("A maior altura é: " + maiorAltura + " metros");
+        alert("A menor altura é: " + menorAltura + " metros");
+    </script>
+</body>
+</html>

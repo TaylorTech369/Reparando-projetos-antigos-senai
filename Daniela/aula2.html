@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        nome = String(prompt("Escreva seu nome: "))
+
+        altura = Number(prompt("Escreva sua altura: ")).toFixed(2)
+        peso = Number(prompt("Digite seu peso: ")).toFixed(2)
+
+        altura2 = (altura ** 2)
+        IMC = peso/altura2
+
+        // alert(IMC)
+
+        if(IMC <= 18.5 && IMC >= 0) {
+            alert(` ${nome} Você está Abaixo do peso`)
+        }
+
+        else if(IMC >= 18.5 && IMC <= 24.9) {
+            alert(` ${nome} Você está com um Peso normal`)
+        }
+
+        else if(IMC >= 25 && IMC <= 29.9) {
+            alert(` ${nome} Você esta Acima do peso`)
+        }
+
+        else if(IMC >= 30 && IMC <= 34.9) {
+            alert(` ${nome} Você esta começando a ficar Obeso`)
+        }
+
+        else if(IMC >= 35 && IMC <= 39.9) {
+            alert(` ${nome} Você esta Obeso`)
+        }
+
+        else if(IMC <= 40) {
+            alert(` ${nome} Você esta MUITO Obeso`)
+        }
+            
+    </script>
+</body>
+</html>

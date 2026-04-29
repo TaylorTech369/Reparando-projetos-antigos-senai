@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+    <div>
+    <button id="space" onclick="space()">Space</button>
+    </div>
+
+    <div>
+    <button id="floresta" onclick="floresta()">floresta</button>
+    </div>
+
+    <div>
+    <button id="biblioteca" onclick="biblioteca()">biblioteca</button>
+    </div>
+        
+<body>
+
+    <style>
+
+        Body {
+            background-repeat: no-repeat;
+            background-size: 100%;
+        }
+
+        #space {
+        background-image: url("imagens/espaco1.gif");
+        background-repeat: no-repeat;
+        background-size: 100%;
+        width: 200px; /* Largura */
+        height: auto; /* Altura */
+        padding: 12px; /* Cria a distância entre o conteúdo do elemento e suas bordas. */
+        margin-top: 12px; /* Define o espaço do elemento com o elemento de cima */
+        border: 2px solid rgba(13, 74, 116, 0.541); /* Define e estiliza as bordas dos elementos HTML. */
+        border-radius: 8px; /* arredonda os cantos de um elemento. */
+        background-color: rgba(30, 87, 141, 0.25); /* Define a cor e opacidade do fundo */
+        color: rgba(11, 45, 77, 0.505); /* Define a cor das Letras */
+        font-size: 16px; /* Tamanho da fonte */
+        font-weight: 900; /* Grossura da fonte */
+        font-style: oblique; /* Estilo da fonte (Normal, Italic e Oblique */
+        text-shadow: 0 0 10px #132452; /* Brilho ou sombra do texto */
+        box-shadow: 0 0 5px #000000; /* Brilho ou sombra da caixa */
+        }
+
+        #floresta {
+        background-image: url("imagens/floresta1.gif");
+        background-repeat: no-repeat;
+        background-size: 100%;
+        width: 200px; /* Largura */
+        height: auto; /* Altura */
+        padding: 12px; /* Cria a distância entre o conteúdo do elemento e suas bordas. */
+        margin-top: 12px; /* Define o espaço do elemento com o elemento de cima */
+        border: 2px solid rgba(13, 74, 116, 0.541); /* Define e estiliza as bordas dos elementos HTML. */
+        border-radius: 8px; /* arredonda os cantos de um elemento. */
+        background-color: rgba(30, 87, 141, 0.25); /* Define a cor e opacidade do fundo */
+        color: rgba(11, 45, 77, 0.505); /* Define a cor das Letras */
+        font-size: 16px; /* Tamanho da fonte */
+        font-weight: 900; /* Grossura da fonte */
+        font-style: oblique; /* Estilo da fonte (Normal, Italic e Oblique */
+        text-shadow: 0 0 10px #132452; /* Brilho ou sombra do texto */
+        box-shadow: 0 0 5px #000000; /* Brilho ou sombra da caixa */
+        }
+
+        #biblioteca {
+        background-image: url("imagens/biblioteca1.gif");
+        background-repeat: no-repeat;
+        background-size: 100%;
+        width: 200px; /* Largura */
+        height: auto; /* Altura */
+        padding: 12px; /* Cria a distância entre o conteúdo do elemento e suas bordas. */
+        margin-top: 12px; /* Define o espaço do elemento com o elemento de cima */
+        border: 2px solid rgba(97, 51, 14, 0.541); /* Define e estiliza as bordas dos elementos HTML. */
+        border-radius: 8px; /* arredonda os cantos de um elemento. */
+        background-color: rgba(122, 82, 22, 0.25); /* Define a cor e opacidade do fundo */
+        color: rgba(77, 37, 11, 0.505); /* Define a cor das Letras */
+        font-size: 16px; /* Tamanho da fonte */
+        font-weight: 900; /* Grossura da fonte */
+        font-style: oblique; /* Estilo da fonte (Normal, Italic e Oblique */
+        text-shadow: 0 0 10px #522c13; /* Brilho ou sombra do texto */
+        box-shadow: 0 0 5px #000000; /* Brilho ou sombra da caixa */
+        }
+
+    </style>
+
+    <script>
+        function space() {
+        document.getElementById("space").style.backgroundImage = 'url("imagens/espaco1.gif")'
+        document.body.style.backgroundImage = 'url("imagens/espaco1.gif")'}
+        document.body.style.backgroundSize = 'contain';
+        document.body.style.backgroundPositionY = 'center';
+        document.body.style.backgroundPosition = 'center';
+
+
+        function floresta() {
+        document.getElementById("floresta").style.backgroundImage = 'url("imagens/floresta2.gif")'
+        document.body.style.backgroundImage = 'url("imagens/floresta2.gif")'}
+        document.body.style.backgroundSize = 'contain';
+
+
+        function biblioteca() {
+        document.getElementById("biblioteca").style.backgroundImage = 'url("imagens/biblioteca1.gif")'
+        document.body.style.backgroundImage = 'url("imagens/biblioteca1.gif")'}
+        document.body.style.backgroundSize = 'contain';
+
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+        let aluno_s = ["Diego","Tiago","Luiz","Matheus","Daniela","Taylor"]
+
+        var aluno = prompt("Informe o nome do aluno: ")
+
+        if(aluno_s.includes(aluno)){
+        var nota1 = Number(prompt("Informe a nota 1: "))
+        var nota2 = Number(prompt("Informe a nota 2: "))
+            
+        var media = (nota1 + nota2) / 2
+        alert(media)
+
+        if(media >= 7) {
+            alert(` ${aluno} você está aprovado `)
+        }
+
+        else if(media >= 4 && media < 7) {
+            alert(` ${aluno} você está em recuperação `)
+        }
+        else {
+            alert(` ${aluno} você está reprovado `)
+        }
+        }
+    </script>
+    
+</body>
+</html>

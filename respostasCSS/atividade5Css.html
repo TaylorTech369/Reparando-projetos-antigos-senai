@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário em Duas Colunas</title>
+    <style>
+        .formulario {
+            /* Usa Grid para organizar os elementos em uma grade bidimensional. */
+            display: grid;
+            
+            /* Define duas colunas com larguras iguais (1fr para cada). */
+            grid-template-columns: 1fr 1fr;
+            
+            /* Adiciona um espaçamento de 10 pixels entre as linhas e colunas. */
+            gap: 10px;
+            
+            /* Define a largura máxima do formulário para melhor visualização. */
+            max-width: 600px;
+            
+            /* Centraliza o formulário na página. */
+            margin: 50px auto;
+            
+            /* Adiciona um padding e borda para estilização. */
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+
+        .formulario input {
+            /* Adiciona espaçamento interno aos campos de input. */
+            padding: 10px;
+            
+            /* Define a largura total dos inputs dentro da coluna. */
+            width: 100%;
+            
+            /* Arredonda as bordas dos inputs. */
+            border-radius: 5px;
+            
+            /* Adiciona uma borda sutil. */
+            border: 1px solid #ccc;
+            
+            /* Define o tamanho da fonte. */
+            font-size: 16px;
+        }
+
+        .formulario button {
+            /* Define que o botão ocupe as duas colunas do grid. */
+            grid-column: 1 / 3;
+            
+            /* Centraliza o botão dentro da sua célula no grid. */
+            justify-self: center;
+            
+            /* Define a largura do botão. */
+            width: 50%;
+            
+            /* Adiciona espaçamento interno. */
+            padding: 10px;
+            
+            /* Define a cor de fundo do botão. */
+            background-color: #007BFF;
+            
+            /* Define a cor do texto do botão. */
+            color: white;
+            
+            /* Remove a borda padrão. */
+            border: none;
+            
+            /* Arredonda as bordas do botão. */
+            border-radius: 5px;
+            
+            /* Altera o cursor para indicar que é clicável. */
+            cursor: pointer;
+            
+            /* Adiciona uma transição suave para o efeito hover. */
+            transition: background-color 0.3s ease;
+        }
+
+        .formulario button:hover {
+            /* Altera a cor de fundo do botão ao passar o mouse. */
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <form class="formulario">
+        <input type="text" placeholder="Nome">
+        <input type="email" placeholder="Email">
+        <input type="text" placeholder="Telefone">
+        <input type="text" placeholder="Cidade">
+        <button>Enviar</button>
+    </form>
+
+</body>
+</html>

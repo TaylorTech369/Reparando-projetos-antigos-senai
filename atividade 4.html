@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        chico = 1.50;
+        juca = 1.10;
+        ano = 0;
+
+        while(chico > juca) {
+
+            chico = chico + 0.02;
+            juca = juca + 0.03;
+            ano = ano + 1;
+
+            alert(`Chico: ${chico.toFixed(2)} \n Juca: ${juca.toFixed(2)} \n Ano: ${ano}`);
+            
+            console.log(`Chico: ${chico.toFixed(2)} Juca: ${juca.toFixed(2)}`);
+        }
+
+    </script>
+</body>
+</html>

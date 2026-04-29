@@ -1,0 +1,51 @@
+        
+        <!---->
+        <DOCTYPE html>
+
+            <!--indica que o idioma principal do documento (Site) é o português do Brasil.-->
+            <html lang="pt-br">
+    
+            <head>
+    
+            <!--serve para definir a codificação de caracteres da página HTML(Incluindo simbolos e emojis)-->
+            <meta charset="UTF-8">
+    
+            <!--garante que o site se adapte corretamente à tela do dispositivo, sem zoom desnecessário.-->
+            <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+            
+            <!--Titulo do Site-->
+            <title>Imc</title>
+    
+            
+            </head>
+    
+            <body>
+
+            <script>
+                
+                altura = Number(prompt("digite sua altura"))
+
+                genero = prompt("digite seu genero")
+
+                let elevado = altura * 2 && altura * 2
+
+                let masculino_ideal = 22 * elevado;
+                let feminino_ideal = 21 * elevado;
+
+                if(genero == "masculino"){
+
+                alert("Seu peso ideal é" + masculino_ideal)
+
+                }
+
+                if(genero == "feminino"){
+
+                alert("Seu peso ideal é" + feminino_ideal)
+
+                }
+
+            </script>
+    
+            </body>
+    
+            </html>

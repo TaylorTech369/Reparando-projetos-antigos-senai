@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Calculadora de Combustível</title>
+</head>
+<body>
+    <script>
+        var AG = Number(prompt("Você quer abastecer com Álcool(1) ou Gasolina(2)?"));
+        var QuantosLitros = Number(prompt("Quantos litros você quer comprar?"));
+
+        var precoAlcool = 4.29;
+        var precoGasolina = 5.15;
+        var precoFinal = 0;
+
+        if (AG === 1) {
+            // Álcool
+            if (QuantosLitros <= 20) {
+                precoFinal = QuantosLitros * precoAlcool * (1 - 0.03);
+            } else {
+                precoFinal = QuantosLitros * precoAlcool * (1 - 0.05);
+            }
+            alert("O valor a ser pago é: R$ " + precoFinal.toFixed(2));
+        } else if (AG === 2) {
+            // Gasolina
+            if (QuantosLitros <= 20) {
+                precoFinal = QuantosLitros * precoGasolina * (1 - 0.04);
+            } else {
+                precoFinal = QuantosLitros * precoGasolina * (1 - 0.06);
+            }
+            alert("O valor a ser pago é: R$ " + precoFinal.toFixed(2));
+        } else {
+            alert("Opção inválida! Por favor, escolha 1 para Álcool ou 2 para Gasolina.");
+        }
+    </script>
+</body>
+</html>
